@@ -1,0 +1,18 @@
+[2026-02-07T09:21:58.028+0000] {local_task_job_runner.py:123} INFO - ::group::Pre task execution logs
+[2026-02-07T09:21:58.113+0000] {taskinstance.py:2603} INFO - Dependencies all met for dep_context=non-requeueable deps ti=<TaskInstance: churn_pipeline.clean_billing manual__2026-02-07T09:16:12+00:00 [queued]>
+[2026-02-07T09:21:58.171+0000] {taskinstance.py:2603} INFO - Dependencies all met for dep_context=requeueable deps ti=<TaskInstance: churn_pipeline.clean_billing manual__2026-02-07T09:16:12+00:00 [queued]>
+[2026-02-07T09:21:58.176+0000] {taskinstance.py:2856} INFO - Starting attempt 1 of 3
+[2026-02-07T09:21:58.267+0000] {taskinstance.py:2879} INFO - Executing <Task(PythonOperator): clean_billing> on 2026-02-07 09:16:12+00:00
+[2026-02-07T09:21:58.299+0000] {standard_task_runner.py:72} INFO - Started process 561 to run task
+[2026-02-07T09:21:58.299+0000] {standard_task_runner.py:104} INFO - Running: ['airflow', 'tasks', 'run', 'churn_pipeline', 'clean_billing', 'manual__2026-02-07T09:16:12+00:00', '--job-id', '21', '--raw', '--subdir', 'DAGS_FOLDER/churn_pipeline.py', '--cfg-path', '/tmp/tmpiwn6zp2e']
+[2026-02-07T09:21:58.321+0000] {standard_task_runner.py:105} INFO - Job 21: Subtask clean_billing
+[2026-02-07T09:21:58.577+0000] {task_command.py:467} INFO - Running <TaskInstance: churn_pipeline.clean_billing manual__2026-02-07T09:16:12+00:00 [running]> on host ba9dd47700be
+[2026-02-07T09:21:59.016+0000] {taskinstance.py:3122} INFO - Exporting env vars: AIRFLOW_CTX_DAG_OWNER='data-team' AIRFLOW_CTX_DAG_ID='churn_pipeline' AIRFLOW_CTX_TASK_ID='clean_billing' AIRFLOW_CTX_EXECUTION_DATE='2026-02-07T09:16:12+00:00' AIRFLOW_CTX_TRY_NUMBER='1' AIRFLOW_CTX_DAG_RUN_ID='manual__2026-02-07T09:16:12+00:00'
+[2026-02-07T09:21:59.019+0000] {taskinstance.py:731} INFO - ::endgroup::
+[2026-02-07T09:22:00.776+0000] {logging_mixin.py:190} INFO - Cleaned billing data: 7043 rows -> staging/billing_clean.parquet
+[2026-02-07T09:22:00.787+0000] {python.py:240} INFO - Done. Returned value was: None
+[2026-02-07T09:22:00.817+0000] {taskinstance.py:340} INFO - ::group::Post task execution logs
+[2026-02-07T09:22:00.819+0000] {taskinstance.py:352} INFO - Marking task as SUCCESS. dag_id=churn_pipeline, task_id=clean_billing, run_id=manual__2026-02-07T09:16:12+00:00, execution_date=20260207T091612, start_date=20260207T092158, end_date=20260207T092200
+[2026-02-07T09:22:00.929+0000] {local_task_job_runner.py:261} INFO - Task exited with return code 0
+[2026-02-07T09:22:01.096+0000] {taskinstance.py:3891} INFO - 0 downstream tasks scheduled from follow-on schedule check
+[2026-02-07T09:22:01.109+0000] {local_task_job_runner.py:240} INFO - ::endgroup::

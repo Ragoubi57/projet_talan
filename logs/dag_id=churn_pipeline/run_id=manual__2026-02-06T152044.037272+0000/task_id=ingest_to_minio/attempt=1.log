@@ -1,0 +1,19 @@
+[2026-02-06T15:27:21.794+0000] {local_task_job_runner.py:123} INFO - ::group::Pre task execution logs
+[2026-02-06T15:27:21.814+0000] {taskinstance.py:2603} INFO - Dependencies all met for dep_context=non-requeueable deps ti=<TaskInstance: churn_pipeline.ingest_to_minio manual__2026-02-06T15:20:44.037272+00:00 [queued]>
+[2026-02-06T15:27:21.829+0000] {taskinstance.py:2603} INFO - Dependencies all met for dep_context=requeueable deps ti=<TaskInstance: churn_pipeline.ingest_to_minio manual__2026-02-06T15:20:44.037272+00:00 [queued]>
+[2026-02-06T15:27:21.830+0000] {taskinstance.py:2856} INFO - Starting attempt 1 of 3
+[2026-02-06T15:27:21.856+0000] {taskinstance.py:2879} INFO - Executing <Task(PythonOperator): ingest_to_minio> on 2026-02-06 15:20:44.037272+00:00
+[2026-02-06T15:27:21.865+0000] {standard_task_runner.py:72} INFO - Started process 230 to run task
+[2026-02-06T15:27:21.870+0000] {standard_task_runner.py:104} INFO - Running: ['airflow', 'tasks', 'run', 'churn_pipeline', 'ingest_to_minio', 'manual__2026-02-06T15:20:44.037272+00:00', '--job-id', '5', '--raw', '--subdir', 'DAGS_FOLDER/churn_pipeline.py', '--cfg-path', '/tmp/tmpqcpz1jzt']
+[2026-02-06T15:27:21.874+0000] {standard_task_runner.py:105} INFO - Job 5: Subtask ingest_to_minio
+[2026-02-06T15:27:21.954+0000] {task_command.py:467} INFO - Running <TaskInstance: churn_pipeline.ingest_to_minio manual__2026-02-06T15:20:44.037272+00:00 [running]> on host 5358ce4ab390
+[2026-02-06T15:27:22.044+0000] {taskinstance.py:3122} INFO - Exporting env vars: AIRFLOW_CTX_DAG_OWNER='data-team' AIRFLOW_CTX_DAG_ID='churn_pipeline' AIRFLOW_CTX_TASK_ID='ingest_to_minio' AIRFLOW_CTX_EXECUTION_DATE='2026-02-06T15:20:44.037272+00:00' AIRFLOW_CTX_TRY_NUMBER='1' AIRFLOW_CTX_DAG_RUN_ID='manual__2026-02-06T15:20:44.037272+00:00'
+[2026-02-06T15:27:22.046+0000] {taskinstance.py:731} INFO - ::endgroup::
+[2026-02-06T15:27:23.245+0000] {logging_mixin.py:190} INFO - Uploaded /opt/airflow/dags/data/raw/churn_data.csv -> s3://telecom-data/raw/billing/churn_data.csv
+[2026-02-06T15:27:23.466+0000] {logging_mixin.py:190} INFO - Uploaded /opt/airflow/dags/data/raw/tickets.json -> s3://telecom-data/raw/tickets/tickets.json
+[2026-02-06T15:27:23.468+0000] {python.py:240} INFO - Done. Returned value was: None
+[2026-02-06T15:27:23.497+0000] {taskinstance.py:340} INFO - ::group::Post task execution logs
+[2026-02-06T15:27:23.499+0000] {taskinstance.py:352} INFO - Marking task as SUCCESS. dag_id=churn_pipeline, task_id=ingest_to_minio, run_id=manual__2026-02-06T15:20:44.037272+00:00, execution_date=20260206T152044, start_date=20260206T152721, end_date=20260206T152723
+[2026-02-06T15:27:23.613+0000] {local_task_job_runner.py:261} INFO - Task exited with return code 0
+[2026-02-06T15:27:23.709+0000] {taskinstance.py:3891} INFO - 1 downstream tasks scheduled from follow-on schedule check
+[2026-02-06T15:27:23.719+0000] {local_task_job_runner.py:240} INFO - ::endgroup::

@@ -1,0 +1,31 @@
+\contentsline {section}{\numberline {1}Project Overview}{2}{section.1}%
+\contentsline {section}{\numberline {2}Technology Stack}{2}{section.2}%
+\contentsline {section}{\numberline {3}Docker Services}{2}{section.3}%
+\contentsline {subsection}{\numberline {3.1}Dependency chain}{2}{subsection.3.1}%
+\contentsline {subsection}{\numberline {3.2}Airflow startup command}{3}{subsection.3.2}%
+\contentsline {section}{\numberline {4}Credentials and Access Points}{3}{section.4}%
+\contentsline {section}{\numberline {5}Source Data}{3}{section.5}%
+\contentsline {subsection}{\numberline {5.1}churn\_data.csv (Billing)}{3}{subsection.5.1}%
+\contentsline {subsection}{\numberline {5.2}tickets.json (Support tickets)}{4}{subsection.5.2}%
+\contentsline {section}{\numberline {6}Batch Pipeline: Airflow DAG}{4}{section.6}%
+\contentsline {subsection}{\numberline {6.1}Task graph (10 tasks, 4 stages)}{4}{subsection.6.1}%
+\contentsline {subsection}{\numberline {6.2}Task details}{5}{subsection.6.2}%
+\contentsline {subsection}{\numberline {6.3}Helper functions}{5}{subsection.6.3}%
+\contentsline {subsection}{\numberline {6.4}MinIO path layout after a successful DAG run}{5}{subsection.6.4}%
+\contentsline {section}{\numberline {7}Final Data Schema (churn\_analytics.parquet)}{6}{section.7}%
+\contentsline {section}{\numberline {8}Streaming Layer: Kafka}{6}{section.8}%
+\contentsline {subsection}{\numberline {8.1}Architecture}{6}{subsection.8.1}%
+\contentsline {subsection}{\numberline {8.2}Producer (\texttt {streaming/producer.py})}{6}{subsection.8.2}%
+\contentsline {subsection}{\numberline {8.3}Consumer (\texttt {streaming/consumer.py})}{7}{subsection.8.3}%
+\contentsline {section}{\numberline {9}Dashboard (\texttt {dashboard/app.py})}{7}{section.9}%
+\contentsline {subsection}{\numberline {9.1}Tab 1: Batch Analytics}{7}{subsection.9.1}%
+\contentsline {subsection}{\numberline {9.2}Tab 2: Live Stream}{8}{subsection.9.2}%
+\contentsline {subsection}{\numberline {9.3}Styling}{8}{subsection.9.3}%
+\contentsline {section}{\numberline {10}Docker Images}{8}{section.10}%
+\contentsline {subsection}{\numberline {10.1}Root Dockerfile (Airflow)}{8}{subsection.10.1}%
+\contentsline {subsection}{\numberline {10.2}streaming/Dockerfile (Producer + Consumer)}{8}{subsection.10.2}%
+\contentsline {subsection}{\numberline {10.3}dashboard/Dockerfile (Streamlit)}{8}{subsection.10.3}%
+\contentsline {section}{\numberline {11}File Structure}{9}{section.11}%
+\contentsline {section}{\numberline {12}Data Flow Summary}{9}{section.12}%
+\contentsline {section}{\numberline {13}Key Configuration Details}{9}{section.13}%
+\contentsline {section}{\numberline {14}How to Run}{10}{section.14}%

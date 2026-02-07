@@ -1,0 +1,18 @@
+[2026-02-07T09:17:49.479+0000] {local_task_job_runner.py:123} INFO - ::group::Pre task execution logs
+[2026-02-07T09:17:49.512+0000] {taskinstance.py:2603} INFO - Dependencies all met for dep_context=non-requeueable deps ti=<TaskInstance: churn_pipeline.ingest_tickets manual__2026-02-07T09:16:12+00:00 [queued]>
+[2026-02-07T09:17:49.542+0000] {taskinstance.py:2603} INFO - Dependencies all met for dep_context=requeueable deps ti=<TaskInstance: churn_pipeline.ingest_tickets manual__2026-02-07T09:16:12+00:00 [queued]>
+[2026-02-07T09:17:49.544+0000] {taskinstance.py:2856} INFO - Starting attempt 1 of 3
+[2026-02-07T09:17:49.597+0000] {taskinstance.py:2879} INFO - Executing <Task(PythonOperator): ingest_tickets> on 2026-02-07 09:16:12+00:00
+[2026-02-07T09:17:49.612+0000] {standard_task_runner.py:72} INFO - Started process 250 to run task
+[2026-02-07T09:17:49.621+0000] {standard_task_runner.py:104} INFO - Running: ['airflow', 'tasks', 'run', 'churn_pipeline', 'ingest_tickets', 'manual__2026-02-07T09:16:12+00:00', '--job-id', '11', '--raw', '--subdir', 'DAGS_FOLDER/churn_pipeline.py', '--cfg-path', '/tmp/tmprfw7vz0m']
+[2026-02-07T09:17:49.631+0000] {standard_task_runner.py:105} INFO - Job 11: Subtask ingest_tickets
+[2026-02-07T09:17:49.796+0000] {task_command.py:467} INFO - Running <TaskInstance: churn_pipeline.ingest_tickets manual__2026-02-07T09:16:12+00:00 [running]> on host ba9dd47700be
+[2026-02-07T09:17:49.981+0000] {taskinstance.py:3122} INFO - Exporting env vars: AIRFLOW_CTX_DAG_OWNER='data-team' AIRFLOW_CTX_DAG_ID='churn_pipeline' AIRFLOW_CTX_TASK_ID='ingest_tickets' AIRFLOW_CTX_EXECUTION_DATE='2026-02-07T09:16:12+00:00' AIRFLOW_CTX_TRY_NUMBER='1' AIRFLOW_CTX_DAG_RUN_ID='manual__2026-02-07T09:16:12+00:00'
+[2026-02-07T09:17:49.983+0000] {taskinstance.py:731} INFO - ::endgroup::
+[2026-02-07T09:17:51.299+0000] {logging_mixin.py:190} INFO - Uploaded tickets.json (361 KB) -> s3://telecom-data/raw/tickets/tickets.json
+[2026-02-07T09:17:51.300+0000] {python.py:240} INFO - Done. Returned value was: None
+[2026-02-07T09:17:51.333+0000] {taskinstance.py:340} INFO - ::group::Post task execution logs
+[2026-02-07T09:17:51.335+0000] {taskinstance.py:352} INFO - Marking task as SUCCESS. dag_id=churn_pipeline, task_id=ingest_tickets, run_id=manual__2026-02-07T09:16:12+00:00, execution_date=20260207T091612, start_date=20260207T091749, end_date=20260207T091751
+[2026-02-07T09:17:51.387+0000] {local_task_job_runner.py:261} INFO - Task exited with return code 0
+[2026-02-07T09:17:51.445+0000] {taskinstance.py:3891} INFO - 1 downstream tasks scheduled from follow-on schedule check
+[2026-02-07T09:17:51.453+0000] {local_task_job_runner.py:240} INFO - ::endgroup::
